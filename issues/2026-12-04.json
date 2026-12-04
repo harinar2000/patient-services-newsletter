@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-04",
+  "title": "Patient Services Newsletter: Week of Dec 4, 2026",
+  "summary": "This week's biggest theme is the fight over copay assistance: nearly three years on, the federal accumulator ruling is still unenforced, so patients are testing ERISA class actions against Anthem and UnitedHealthcare. New research also shows PBM-driven biosimilar switches leave patients with far thinner copay support. In policy, a bipartisan Senate bill would delay HRSA's 340B rebate pilot two years just weeks before its Jan. 1 start, and Medicare's third negotiation cycle and a shrinking Part D market point to a busy 2027 for access teams. In prescribe-to-fill, the DEA finalized permanent telemedicine prescribing rules and e-prescribing is moving into AI assistants. On the DTP side, Novo added Noom as another cash-pay Wegovy front door. Hub vendors (Cognizant, Sempre, Cinnamon) are all betting on AI agents paired with human specialists to cut time to therapy.",
+  "sections": [
+    {
+      "name": "Patient Services Hubs",
+      "items": [
+        {
+          "headline": "Cinnamon and Unlimited Systems bundle PA and financial-assistance automation into specialty practice RCM platform",
+          "source": "CROFirst",
+          "url": "https://crofirst.com/strategic-revenue-management/unlimited-systems-and-cinnamon-partner-on-prior-authorization-and-patient-financial-assistance/",
+          "published": "2026-12-02",
+          "segments": [
+            "Specialty",
+            "Oncology"
+          ],
+          "summary": "Cinnamon's pharmacy- and medical-benefit prior authorization and patient financial assistance automation is being embedded in Unlimited Systems' Unlimited Financials revenue-cycle platform at no extra cost to specialty practices. Cinnamon's CEO says the deal extends its medication-access tools to more than 4,000 oncology providers, and the workflow keeps a human in the loop.",
+          "why_it_matters": "Provider-side tools that handle PA and copay/foundation work are taking over tasks hubs used to own, so manufacturers need their hub data to connect with these platforms."
+        },
+        {
+          "headline": "Executive Conversations: where friction still sits in patient support (Asembia, Orsini, FuzeRx panel)",
+          "source": "Pharmaceutical Commerce",
+          "url": "https://www.pharmaceuticalcommerce.com/view/executive-conversations-where-unnecessary-friction-persists-in-patient-support",
+          "published": "2026-12-02",
+          "segments": [
+            "Specialty"
+          ],
+          "summary": "Asembia's Ray Tancredi told the panel that year-one conversion for a new drug may be around 35%. He said almost half of prescriptions face a PA that is never overcome, and in about 15% of cases the claim is paid but the patient never fills it. Panelists from Orsini and FuzeRx argued for one point of entry, shared vendor KPIs and pre-launch 'dress rehearsals' of hub, SP and technology handoffs.",
+          "why_it_matters": "Useful benchmarks and design rules for anyone planning a 2027 launch hub or rebidding vendors."
+        },
+        {
+          "headline": "Cognizant launches AI-enabled 'Patient Hub Operations', targeting time-to-therapy under 7 days",
+          "source": "Cognizant (PR Newswire)",
+          "url": "https://news.cognizant.com/2026-11-18-Introducing-Cognizant-R-Patient-Hub-Operations-AI-enabled-patient-access-offering-designed-to-shorten-the-path-from-prescription-to-therapy",
+          "published": "2026-11-18",
+          "segments": [
+            "Specialty"
+          ],
+          "summary": "Cognizant's new hub offering is built on NVIDIA computing. AI agents (patient inquiry, routing, translation, human handoff, call summarization) work alongside human specialists, and BV, PA and financial assistance all start in parallel at intake. Cognizant says it aims to cut prescription-to-therapy time from about 30 days to under seven, a target based on its own workflow analysis.",
+          "why_it_matters": "Large IT/BPO firms are now competing for hub work on AI-plus-human pricing, which gives manufacturers new leverage in hub RFPs. [Older item: published 16 days ago.]"
+        },
+        {
+          "headline": "Sempre Health launches Atlas, a managed AI voice service for hub, payer and PBM calls",
+          "source": "Sempre Health (PR Newswire)",
+          "url": "https://www.semprehealth.com/sempre-health-launches-atlas-an-ai-voice-service-for-life-science-hubs-payers-and-pbms/",
+          "published": "2026-11-16",
+          "segments": [
+            "Specialty",
+            "Primary Care"
+          ],
+          "summary": "Atlas is an AI voice service for manufacturers. It calls payers about benefits, PAs and appeals, follows up with provider offices, and contacts patients about enrollment, shipping and adherence. Sempre runs it on customers' behalf, records every call and captures adverse events, and says its agents have already spent more than 22,000 hours on pharmacy calls for more than 70,000 patients.",
+          "why_it_matters": "Outsourced AI calling for BV/PA follow-up could cut hub staffing costs, but the governance and adverse-event capture terms need close review. [Older item: published 18 days ago.]"
+        }
+      ]
+    },
+    {
+      "name": "Copay Programs",
+      "items": [
+        {
+          "headline": "Copay accumulator ban still unenforced nearly three years after 2023 ruling",
+          "source": "BioXconomy (Informa)",
+          "url": "https://www.bioxconomy.com/access-and-channel/copay-accumulator-ban-still-unenforced-years-later",
+          "published": "2026-12-01",
+          "segments": [
+            "Specialty",
+            "Primary Care"
+          ],
+          "summary": "At the Patient Pathways conference, the HIV and Hepatitis Policy Institute's Kevin Herwig said the 2023 HIVHPI v. HHS ruling, which bars accumulators except for brands with a generic equivalent, still has not been enforced. Herwig said premiums rose 20.8% in ban states and more in non-ban states. He also noted that House appropriations report language (non-binding) urges CMS to enforce the ruling.",
+          "why_it_matters": "Without federal enforcement, copay program budgets keep being drained by accumulators in non-ban states and self-funded plans."
+        },
+        {
+          "headline": "New ERISA class action challenges Anthem copay accumulator; parallel UnitedHealthcare case response due Dec 8",
+          "source": "O'Neill Institute Health Care Litigation Tracker (Georgetown Law)",
+          "url": "https://litigationtracker.law.georgetown.edu/litigation/miller-v-anthem-insurance-companies-inc/",
+          "published": "2026-11-19",
+          "segments": [
+            "Specialty"
+          ],
+          "summary": "Miller v. Anthem Insurance Companies (S.D. Ind., No. 1:26-cv-02508, filed Nov. 19, 2026) argues that not counting manufacturer assistance toward deductibles and OOP maximums breaches ERISA fiduciary duty and wrongly denies benefits. The plaintiff seeks class certification. It follows Heinz v. UnitedHealthcare (D. Conn., filed Sept. 30), where UnitedHealthcare's response is due Dec. 8, 2026.",
+          "why_it_matters": "If ERISA claims work, self-funded plans that state bans can't reach could become exposed, which would change how accumulators and maximizers are designed."
+        },
+        {
+          "headline": "Payer-driven adalimumab biosimilar switches cut patients' copay aid from up to $14,000 to roughly $1,200-$3,000",
+          "source": "AJMC",
+          "url": "https://www.ajmc.com/view/payer-driven-adalimumab-biosimilar-switches-cut-patients-copay-aid",
+          "published": "2026-12-03",
+          "segments": [
+            "Specialty"
+          ],
+          "summary": "A JAAD brief report compared copay programs for 10 adalimumab biosimilars with Humira's, which offers up to $14,000 a year. Four biosimilars listed caps (about $1,200-$3,000), five did not disclose limits, and one program had been discontinued. The authors also could not get out-of-pocket estimates from most manufacturers.",
+          "why_it_matters": "PBM private-label biosimilar steering is pushing costs onto patients, and biosimilar makers' thin copay programs are now a visible access risk."
+        }
+      ]
+    },
+    {
+      "name": "Patient Assistance Programs",
+      "items": [
+        {
+          "headline": "Wisconsin cancer centers expand copay, grant and free-drug screening as Part D cap rises to $2,400 in 2027",
+          "source": "AJMC",
+          "url": "https://www.ajmc.com/view/widening-cancer-access-while-guarding-drug-costs-in-wisconsin",
+          "published": "2026-12-04",
+          "segments": [
+            "Oncology"
+          ],
+          "summary": "At an AJMC Institute for Value-Based Medicine event, pharmacy leaders from Froedtert, UW Health, Advocate and Ascension described stricter formulary guardrails, payer contracting and new high-cost-therapy committees. Ascension screens for copay cards, grants, free-drug programs, a charity card and specialty pharmacy assistance. A panelist said many Medicare patients no longer qualify for manufacturer programs after poverty-limit changes.",
+          "why_it_matters": "Health-system SPs are increasingly the ones handing out PAP and foundation help, so manufacturer PAP eligibility changes show up quickly at the cancer center."
+        },
+        {
+          "headline": "Inside CAREXST: onsite oncology financial navigators securing copay and free-drug assistance",
+          "source": "PATHS (company blog)",
+          "url": "https://hcpaths.com/2026/11/25/inside-carexst-oncology-financial-navigation/",
+          "published": "2026-11-25",
+          "segments": [
+            "Oncology"
+          ],
+          "summary": "PATHS describes its CAREXST program, which places financial navigators inside cancer centers. They screen patients early, enroll them in manufacturer copay, foundation and free-drug programs, coordinate with specialty pharmacies, and post assistance to accounts through billing/EHR workflows.",
+          "why_it_matters": "Outsourced provider-side navigation is growing alongside manufacturer hubs, so PAP enrollment increasingly runs through third parties. [Vendor-authored.]"
+        },
+        {
+          "headline": "Donor Alliance Foundation launches Transplant Housing Fund to remove a non-drug access barrier",
+          "source": "Donor Alliance",
+          "url": "https://www.donoralliance.org/newsroom/donation-essentials/donor-alliance-foundation-launches-transplant-housing-fund-to-help-patients-access-care/",
+          "published": "2026-11-24",
+          "segments": [
+            "Specialty"
+          ],
+          "summary": "The fund, launched Nov. 19, aims to raise $400,000 a year to pay for 45 days of post-transplant housing for about 60 patients and caregivers in Denver. Donor Alliance says about 60 transplant-eligible patients a year are turned away because they cannot show where they will stay.",
+          "why_it_matters": "A reminder that travel and lodging support (allowed under OIG guidance for independent charities) can decide whether a specialty patient gets treated at all."
+        }
+      ]
+    },
+    {
+      "name": "Specialty Pharmacy",
+      "items": [
+        {
+          "headline": "Saint Peter's Healthcare System opens first health-system specialty pharmacy with Clearway Health",
+          "source": "ROI-NJ",
+          "url": "https://www.roi-nj.com/2026/12/03/healthcare/saint-peters-healthcare-system-introduces-specialty-pharmacy-in-somerset/",
+          "published": "2026-12-03",
+          "segments": [
+            "Specialty",
+            "Primary Care"
+          ],
+          "summary": "Saint Peter's (New Brunswick, NJ) opened a specialty pharmacy in Somerset, run with Clearway Health. Pharmacists and patient liaisons are embedded in rheumatology and adult/pediatric endocrinology clinics, gastroenterology is planned for December, and more specialties will follow in 2027. The team handles PAs and copay assistance and helps navigate manufacturer restrictions.",
+          "why_it_matters": "Health-system SPs embedded in clinics keep competing for limited-distribution access and the patient relationship that hubs and PBM SPs want."
+        },
+        {
+          "headline": "Telix's RLS Radiopharmacies licenses all 30 U.S. sites to dispense lutetium-177 therapies",
+          "source": "Telix Pharmaceuticals",
+          "url": "https://telixpharma.com/news-views/telix-announces-u-s-nationwide-lutetium-177-coverage-through-rls/",
+          "published": "2026-12-02",
+          "segments": [
+            "Oncology"
+          ],
+          "summary": "All 30 RLS locations can now dispense prescription Lu-177 targeted radionuclide therapies and ship patient-specific doses to all 50 states. RLS also offers return arrangements for eligible unused doses when treatment is postponed. Telix links this to its proposed merger with ITM, which would add upstream isotope supply.",
+          "why_it_matters": "Radioligand therapy has its own 'specialty pharmacy' channel, where dose timing, scheduling and return logistics determine whether patients can get treated."
+        },
+        {
+          "headline": "Pharming pauses Ruconest manufacturing; U.S. HAE supply may be constrained after mid-December",
+          "source": "Angioedema News (BioNews)",
+          "url": "https://angioedemanews.com/news/production-pause-limit-us-supplies-acute-hae-treatment/",
+          "published": "2026-12-03",
+          "segments": [
+            "Specialty"
+          ],
+          "summary": "A failed sterility simulation at a third-party fill-finish site led Pharming to pause Ruconest production, which it says will likely constrain U.S. supply. Current supply is expected to last through mid-December. Product already at specialty pharmacies or with patients is unaffected, and Pharming is working with the HAEA and its SP partners on continuity.",
+          "why_it_matters": "Rare-disease hubs and SPs will need to triage patients and coordinate therapy switches and payer exceptions quickly."
+        }
+      ]
+    },
+    {
+      "name": "Prescribe-to-Fill",
+      "items": [
+        {
+          "headline": "DEA finalizes permanent special registration for telemedicine prescribing of controlled substances",
+          "source": "AHA News",
+          "url": "https://www.aha.org/news/headline/2026-11-30-dea-issues-final-rule-special-registration-telemedicine-prescribing-controlled-substances",
+          "published": "2026-11-30",
+          "segments": [
+            "Primary Care",
+            "Oncology",
+            "Direct-to-Patient"
+          ],
+          "summary": "The rule creates a Schedule III-V telemedicine registration and a Schedule II-V registration for specialties including psychiatry, hospice/palliative care, oncology and neurology. Prescribers need DEA state telemedicine registrations, and prescribers and pharmacies must keep records. The DEA dropped the proposed same-state, 50% Schedule II cap and 50-state PDMP-check requirements, and practitioners can keep prescribing if they apply before Aug. 15, 2027. DTC platform Hims said on Dec. 1 that the rule puts telehealth testosterone care on a permanent footing.",
+          "why_it_matters": "Telehealth-to-pharmacy pathways for controlled drugs (including DTC platforms) now have a permanent framework, though registration and recordkeeping add work at the pharmacy."
+        },
+        {
+          "headline": "Photon brings e-prescribing and its pharmacy price marketplace into ChatGPT for clinicians",
+          "source": "Fierce Healthcare",
+          "url": "https://www.fiercehealthcare.com/health-tech/photon-pharmacy-marketplace-integrated-chatgpt-clinicians",
+          "published": "2026-11-23",
+          "segments": [
+            "Primary Care",
+            "Direct-to-Patient"
+          ],
+          "summary": "Eligible U.S. clinicians on ChatGPT for Clinicians or ChatGPT for Healthcare can draft, check (allergies/medications), authorize and send non-controlled prescriptions without leaving ChatGPT. Patients get a text link to Photon's marketplace to compare prices and choose a pharmacy. The plugin is free through Dec. 31, 2026.",
+          "why_it_matters": "Prescribing is moving into AI assistants, and the price-comparison step built in there may steer fills before a hub or copay card ever comes into play."
+        },
+        {
+          "headline": "Philadelphia City Council to hold Dec. 7 hearing on independent pharmacy closures",
+          "source": "Philadelphia Magazine",
+          "url": "https://www.phillymag.com/news/2026/12/04/philadelphia-independent-pharmacies-closing/",
+          "published": "2026-12-04",
+          "segments": [
+            "Primary Care"
+          ],
+          "summary": "Councilmember Curtis Jones Jr. called the hearing to look at why the city keeps losing neighborhood pharmacies. The Philadelphia Association of Retail Druggists will press for state action, including a single Medicaid PBM and a minimum commercial reimbursement rate.",
+          "why_it_matters": "Pharmacy deserts reduce fill and adherence rates in primary care and push more volume to mail and DTC channels."
+        },
+        {
+          "headline": "NCPA: rural Texas pharmacist featured on NBC over PBM under-reimbursement",
+          "source": "NCPA",
+          "url": "https://ncpa.org/newsroom/qam/2026/12/04/texas-pharmacist-featured-nbc-segment-under-reimbursement",
+          "published": "2026-12-04",
+          "segments": [
+            "Primary Care"
+          ],
+          "summary": "NBC's segment featured Crystal McEntire of Hyland's Pharmacy in Shamrock, Texas, on unfair PBM contracts. The reporter drove 90 minutes to the nearest pharmacy to show what rural communities lose when independents close.",
+          "why_it_matters": "Rural pharmacy access is turning into a national story that will feed state PBM reimbursement bills in 2027 sessions."
+        }
+      ]
+    },
+    {
+      "name": "Direct-to-Patient",
+      "items": [
+        {
+          "headline": "Novo and Noom launch cash-pay Wegovy access inside Noom's care platform; pill from $149/month",
+          "source": "Noom (GlobeNewswire); also Fierce Healthcare",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412870/0/en/noom-and-novo-collaborate-to-bring-obesity-treatments-to-noom-s-integrated-care-platform.html",
+          "published": "2026-12-01",
+          "segments": [
+            "Direct-to-Patient",
+            "Primary Care"
+          ],
+          "summary": "Eligible Noom members can now get Wegovy pill and injection, cash-pay and prescribed by Noom clinicians, through Noom's integrated pharmacy, bundled with its GLP-1 Companion coaching. Wegovy pill pricing starts at $149/month plus care fees (promotional $29 first month through Jan. 31, 2027, then $39/month annual or $129 month-to-month). The companies will evaluate adding future Novo obesity drugs.",
+          "why_it_matters": "Manufacturers keep spreading DTC cash pricing across third-party telehealth front doors, which takes the prescribe-to-fill journey outside PBMs and traditional hubs."
+        },
+        {
+          "headline": "Novo relaunches NovoCare as a membership DTP program with partners and coming insurance-based delivery",
+          "source": "Fierce Pharma",
+          "url": "https://www.fiercepharma.com/marketing/novo-expands-dtc-program-novocare-support-wegovy-users-through-holistic-health-journey",
+          "published": "2026-11-18",
+          "segments": [
+            "Direct-to-Patient",
+            "Primary Care"
+          ],
+          "summary": "NovoCare now offers a free membership with Wegovy home delivery, coaching, progress tracking and partners (Whoop, Berry Street, Factor, Stitch Fix). Home delivery for commercial and government coverage (e.g., the Medicare GLP-1 Bridge) and a points program are coming. Novo said oral Wegovy has passed eight million prescriptions in about ten months.",
+          "why_it_matters": "DTP platforms are taking on hub-style jobs like benefit checks, adherence and support, which blurs the line between hub and pharmacy. [Older item: published 16 days ago.]"
+        }
+      ]
+    },
+    {
+      "name": "Policy & Regulation",
+      "items": [
+        {
+          "headline": "Bipartisan Senate bill would delay HRSA's 340B Rebate Model Pilot two years",
+          "source": "AHA News",
+          "url": "https://www.aha.org/news/headline/2026-12-04-bipartisan-senate-bill-would-delay-340b-rebate-model-pilot-program",
+          "published": "2026-12-04",
+          "segments": [
+            "Specialty",
+            "Oncology"
+          ],
+          "summary": "Sens. Van Hollen and Hawley introduced the 340B Rebate Model Delay Act on Dec. 3. It would require upfront 340B discounts from Jan. 1, 2027 through Dec. 31, 2028 and bar federal funds for the rebate pilot, which is set to start Jan. 1, 2027. It is the companion to House bill H.R. 10770 and follows an Oct. 9 AHA lawsuit.",
+          "why_it_matters": "Whether rebates start Jan. 1 affects 340B claims-data flows, contract pharmacy economics and how specialty/oncology drugs reach patients through covered entities."
+        },
+        {
+          "headline": "CMS sets 2028 negotiated prices for 13 drugs, the first cycle to include Part B",
+          "source": "CMS",
+          "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+          "published": "2026-11-23",
+          "segments": [
+            "Oncology",
+            "Specialty",
+            "Primary Care"
+          ],
+          "summary": "Maximum Fair Prices for 13 Part B and D drugs take effect Jan. 1, 2028, with estimated net savings of 45% ($9.2B), bringing the total to 37 negotiated drugs. No MFP applies to Xeljanz/Xeljanz XR or Xolair because of generic/biosimilar entry, and Botox is excluded under the AbbVie v. HHS court order. BioPharma Dive (Nov. 25) reports the list includes Trulicity, Orencia and Cosentyx, with Entyvio, Orencia and Cimzia as the first largely Part B drugs. Counting Part D rebates, CMS puts the savings at 33% ($5.5B).",
+          "why_it_matters": "MFP effectuation for oncology and immunology products in 2028 will change specialty pharmacy cash flow, Medicare copay program design and PAP eligibility logic. [Published 11 days ago.]"
+        },
+        {
+          "headline": "New federal PBM disclosure law and DOL rule will reveal pharmacy payments and employer charges",
+          "source": "Marketplace",
+          "url": "https://www.marketplace.org/story/2026/12/01/new-regulations-will-reveal-drug-middleman-fees",
+          "published": "2026-12-01",
+          "segments": [
+            "Specialty",
+            "Primary Care"
+          ],
+          "summary": "A new federal law and an October Labor Department rule require PBMs to disclose, drug by drug, what they pay pharmacies and charge employers. DOL estimates $22B in savings over a decade. Cigna said it will comply but doubts spending will fall, PCMA called the rules redundant, and transparent PBMs report rising demand.",
+          "why_it_matters": "Employer visibility into PBM spread, and into accumulator/maximizer revenue (which the DOL rule also covers, per Pink Sheet), could change how plans treat manufacturer copay assistance."
+        },
+        {
+          "headline": "Drug Channels: stand-alone Part D PDP market keeps shrinking in 2027, down 61% since the IRA",
+          "source": "Drug Channels (Bryce Platt, PharmD)",
+          "url": "https://www.drugchannels.net/2026/12/medicare-part-d-in-2027-slow-motion.html",
+          "published": "2026-12-01",
+          "segments": [
+            "Primary Care",
+            "Specialty"
+          ],
+          "summary": "Regional PDP offerings fall to 316 in 2027, from 360 in 2026 and 804 in 2023. Five sponsors control 94%, and CVS (SilverScript) and HCSC account for 41 of the 44 net offerings lost. CMS is ending the PDP premium stabilization demo, and KFF estimates about 1.2M PDP enrollees are in terminating plans. Preferred pharmacy networks appear in 80% of PDPs.",
+          "why_it_matters": "Plan disruption and higher premiums for 2027 mean more Medicare patients re-checking formularies and pharmacy networks, so expect more BV, PA and PAP volume in January."
+        }
+      ]
+    }
+  ]
+}

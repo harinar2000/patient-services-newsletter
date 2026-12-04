@@ -1,0 +1,14 @@
+{
+  "name": "patient-services-newsletter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static weekly Patient Services Newsletter, published to GitHub Pages.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/test-build.mjs"
+  }
+}
